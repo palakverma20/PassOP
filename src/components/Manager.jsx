@@ -48,8 +48,8 @@ const Manager = () => {
   };
   return (
     <>
-      <div className="relative min-h-screen">
-        <div className="absolute inset-0 -z-10 min-h-screen w-full bg-white [background:radial-gradient(125%_125%_at_50%_10%,#fff_40%,#63e_100%)]"></div>
+      <div className="relative min-h-[87vh]">
+        <div className="absolute inset-0 -z-10 min-h-[87vh] w-full bg-white [background:radial-gradient(125%_125%_at_50%_10%,#fff_40%,#63e_100%)]"></div>
         <div className="mx-auto my-6 max-w-4xl px-15 pb-8 max-[500px]:px-5 max-[400px]:px-2">
           <h1 className="font-bold sm:text-xl text-2xl text-center">
             <span className="text-green-900">&lt;</span>
